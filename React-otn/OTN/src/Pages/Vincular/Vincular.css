@@ -1,0 +1,292 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* MAIN */
+
+main{
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  background-image: url("./LogoOTN.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+main::before{
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.72),
+    rgba(0,10,30,0.88)
+  );
+
+  backdrop-filter: blur(3px);
+}
+
+/* CONTENEDOR */
+
+.form-container{
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+
+  gap: 40px;
+
+  padding: 40px;
+
+  border-radius: 35px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.4);
+
+  position: relative;
+  z-index: 2;
+}
+
+/* IZQUIERDA */
+
+.form-left{
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABELS */
+
+.form-left label{
+  margin-bottom: 8px;
+  margin-top: 18px;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* INPUTS */
+
+.form-left input,
+.form-left textarea{
+  width: 100%;
+
+  padding: 15px 18px;
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+
+  color: white;
+
+  font-size: 1rem;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+/* PLACEHOLDER */
+
+.form-left input::placeholder,
+.form-left textarea::placeholder{
+  color: rgba(255,255,255,0.6);
+}
+
+/* FOCUS */
+
+.form-left input:focus,
+.form-left textarea:focus{
+  border: 1px solid #00d9ff;
+
+  box-shadow:
+    0 0 12px rgba(0,217,255,0.35);
+}
+
+/* TEXTAREA */
+
+.form-left textarea{
+  min-height: 140px;
+
+  resize: none;
+}
+
+/* DERECHA */
+
+.form-right{
+  width: 320px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITULO */
+
+.form-right h2{
+  color: white;
+
+  margin-bottom: 25px;
+
+  font-size: 1.6rem;
+}
+
+/* CONTENEDOR FOTOS */
+
+.photo-boxes{
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
+
+/* CAJAS */
+
+.photo-box{
+  width: 120px;
+  height: 160px;
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.08);
+
+  border: 2px dashed rgba(255,255,255,0.2);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: rgba(255,255,255,0.7);
+
+  font-size: 2.5rem;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+/* HOVER */
+
+.photo-box:hover{
+  transform: translateY(-5px);
+
+  background: rgba(0,198,255,0.08);
+
+  border-color: #00c6ff;
+
+  box-shadow:
+    0 10px 20px rgba(0,198,255,0.2);
+}
+
+/* BOTÓN */
+
+.btn-vincular{
+  margin-top: 35px;
+
+  padding: 16px 40px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER */
+
+.btn-vincular:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00e1ff,
+    #005eff
+  );
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.35);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px){
+
+  .form-container{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-right{
+    width: 100%;
+  }
+}
+
+@media(max-width: 600px){
+
+  main{
+    padding: 25px 15px;
+  }
+
+  .form-container{
+    padding: 25px 20px;
+  }
+
+  .photo-box{
+    width: 100px;
+    height: 140px;
+  }
+
+  .btn-vincular{
+    width: 100%;
+  }
+}

@@ -1,0 +1,335 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.citas{
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 40px 20px;
+
+  background-image: url("./LogoOTN.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+.citas::before{
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.72),
+    rgba(0,10,30,0.88)
+  );
+
+  backdrop-filter: blur(3px);
+}
+
+/* TODO ENCIMA */
+
+.citas > *{
+  position: relative;
+  z-index: 2;
+}
+
+/* BUSCADOR */
+
+.search-section{
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  margin-bottom: 40px;
+}
+
+/* CONTENEDOR BUSCADOR */
+
+.search-wrapper{
+  width: 100%;
+  max-width: 650px;
+
+  position: relative;
+}
+
+/* INPUT */
+
+.search-box{
+  width: 100%;
+  height: 55px;
+
+  border-radius: 40px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  outline: none;
+
+  padding: 0 55px 0 22px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+
+  color: white;
+
+  font-size: 1rem;
+
+  transition: 0.3s;
+}
+
+/* PLACEHOLDER */
+
+.search-box::placeholder{
+  color: rgba(255,255,255,0.6);
+}
+
+/* FOCUS */
+
+.search-box:focus{
+  border: 1px solid #00d9ff;
+
+  box-shadow:
+    0 0 12px rgba(0,217,255,0.35);
+}
+
+/* ICONO */
+
+.search-icon{
+  position: absolute;
+
+  right: 18px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: white;
+
+  font-size: 1.2rem;
+}
+
+/* CONTENIDO */
+
+.content{
+  width: 100%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  display: flex;
+
+  gap: 30px;
+}
+
+/* MENÚ LATERAL */
+
+.side-menu{
+  width: 300px;
+  min-width: 280px;
+
+  height: fit-content;
+
+  padding: 30px 20px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* BOTONES */
+
+.side-btn{
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* HOVER BOTONES */
+
+.side-btn:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  box-shadow:
+    0 8px 20px rgba(0,198,255,0.3);
+}
+
+/* CITAS */
+
+.appointments{
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+/* CARD */
+
+.card{
+  padding: 25px;
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  color: white;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.25);
+
+  transition: 0.3s;
+}
+
+/* HOVER CARD */
+
+.card:hover{
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.35),
+    0 0 20px rgba(0,198,255,0.12);
+}
+
+/* TEXTOS */
+
+.card h3{
+  margin-bottom: 12px;
+
+  font-size: 1.3rem;
+}
+
+.card p{
+  margin-bottom: 8px;
+
+  color: rgba(255,255,255,0.85);
+
+  line-height: 1.6;
+}
+
+/* BOTÓN CANCELAR */
+
+.cancel-btn{
+  margin-top: 18px;
+
+  padding: 14px 24px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER BOTÓN */
+
+.cancel-btn:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00e1ff,
+    #005eff
+  );
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.35);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px){
+
+  .content{
+    flex-direction: column;
+  }
+
+  .side-menu{
+    width: 100%;
+  }
+}
+
+@media(max-width: 600px){
+
+  .citas{
+    padding: 25px 15px;
+  }
+
+  .search-box{
+    height: 50px;
+    font-size: 0.95rem;
+  }
+
+  .card{
+    padding: 20px;
+  }
+
+  .cancel-btn{
+    width: 100%;
+  }
+}

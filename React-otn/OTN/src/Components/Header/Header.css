@@ -1,0 +1,348 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* HEADER */
+
+header{
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 40px;
+
+  background: rgba(10,15,25,0.85);
+
+  backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 999;
+
+  box-shadow:
+    0 5px 20px rgba(0,0,0,0.25);
+}
+
+/* LOGO */
+
+.logo{
+  width: 75px;
+  height: 75px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 3px solid rgba(255,255,255,0.15);
+
+  transition: 0.35s;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 0 20px rgba(0,198,255,0.15);
+}
+
+/* HOVER LOGO */
+
+.logo:hover{
+  transform: scale(1.05);
+
+  box-shadow:
+    0 0 25px rgba(0,198,255,0.35);
+}
+
+/* DERECHA */
+
+.right-section{
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+}
+
+/* NAV */
+
+nav ul{
+  list-style: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+/* LINKS */
+
+nav a{
+  position: relative;
+
+  padding: 12px 20px;
+
+  border-radius: 14px;
+
+  text-decoration: none;
+
+  color: rgba(255,255,255,0.92);
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.35s;
+}
+
+/* HOVER */
+
+nav a:hover{
+  transform: translateY(-2px);
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  box-shadow:
+    0 8px 18px rgba(0,198,255,0.25);
+}
+
+/* AVATAR */
+
+.avatar-container{
+  position: relative;
+}
+
+/* IMG */
+
+.avatar{
+  width: 58px;
+  height: 58px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 3px solid rgba(255,255,255,0.15);
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 0 15px rgba(0,198,255,0.15);
+}
+
+/* HOVER */
+
+.avatar:hover{
+  transform: scale(1.05);
+
+  box-shadow:
+    0 0 25px rgba(0,198,255,0.3);
+}
+
+/* CHECKBOX */
+
+#avatar-toggle{
+  display: none;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu{
+  position: absolute;
+
+  top: 75px;
+  right: 0;
+
+  width: 280px;
+
+  padding: 22px;
+
+  border-radius: 25px;
+
+  background: rgba(10,15,25,0.92);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.4);
+
+  display: none;
+
+  animation: fadeIn 0.3s ease;
+
+  z-index: 999;
+}
+
+/* MOSTRAR */
+
+#avatar-toggle:checked ~ .dropdown-menu{
+  display: block;
+}
+
+/* USER */
+
+.user-name{
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* TEXTO USER */
+
+.user-name h3{
+  color: white;
+
+  font-size: 1rem;
+}
+
+/* BOTONES */
+
+.menu-btn,
+.vincular{
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 14px;
+
+  margin-top: 12px;
+
+  border: none;
+  border-radius: 16px;
+
+  text-decoration: none;
+
+  color: white;
+
+  font-size: 0.95rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+/* COLOR */
+
+.menu-btn,
+.vincular{
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+}
+
+/* LOGOUT */
+
+.logout{
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+}
+
+/* HOVER */
+
+.menu-btn:hover,
+.vincular:hover{
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 20px rgba(0,198,255,0.3);
+}
+
+/* ANIMACIÓN */
+
+@keyframes fadeIn{
+
+  from{
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px){
+
+  header{
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+  }
+
+  .right-section{
+    width: 100%;
+
+    justify-content: space-between;
+  }
+
+  nav ul{
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+}
+
+@media(max-width: 600px){
+
+  nav ul{
+    gap: 10px;
+  }
+
+  nav a{
+    padding: 10px 14px;
+
+    font-size: 0.85rem;
+  }
+
+  .logo{
+    width: 65px;
+    height: 65px;
+  }
+
+  .avatar{
+    width: 50px;
+    height: 50px;
+  }
+
+  .dropdown-menu{
+    width: 240px;
+  }
+}

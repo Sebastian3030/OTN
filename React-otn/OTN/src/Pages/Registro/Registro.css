@@ -1,0 +1,313 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.registro{
+  width: 100%;
+  min-height: 75vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 70px 20px;
+
+  background-image: url("./LogoOTN.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* OVERLAY OSCURO */
+
+.registro::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.65),
+    rgba(0,10,30,0.85)
+  );
+
+  backdrop-filter: blur(2px);
+}
+
+/* CONTENEDOR */
+
+.registro-container{
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+
+  flex-wrap: wrap;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* FORMULARIO */
+
+.formulario{
+  width: 360px;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  background: rgba(4, 20, 40, 0.55);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,183,255,0.15);
+}
+
+/* TITULO */
+
+.formulario h2{
+  text-align: center;
+  margin-bottom: 30px;
+
+  color: white;
+  font-size: 2rem;
+}
+
+/* FORM */
+
+.formulario form{
+  display: flex;
+  flex-direction: column;
+}
+
+/* INPUTS */
+
+.formulario input{
+  padding: 14px 16px;
+
+  margin-bottom: 18px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 14px;
+
+  outline: none;
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 1rem;
+
+  transition: 0.3s;
+}
+
+/* PLACEHOLDER */
+
+.formulario input::placeholder{
+  color: rgba(255,255,255,0.65);
+}
+
+/* FOCUS */
+
+.formulario input:focus{
+  border: 1px solid #00d9ff;
+
+  box-shadow:
+    0 0 10px rgba(0,217,255,0.4);
+
+  background: rgba(255,255,255,0.12);
+}
+
+/* BOTÓN */
+
+.formulario button{
+  margin-top: 10px;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.35);
+}
+
+/* HOVER BOTÓN */
+
+.formulario button:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00e1ff,
+    #005eff
+  );
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.4);
+}
+
+/* ICONOS */
+
+.social-icons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+/* ICONOS IMG */
+
+.social-icons img{
+  width: 38px;
+  height: 38px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* HOVER ICONOS */
+
+.social-icons img:hover{
+  transform: scale(1.15);
+}
+
+/* CARRUSEL */
+
+.carousel{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+}
+
+/* IMAGEN */
+
+.carousel img{
+  width: 380px;
+  max-width: 100%;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,183,255,0.15);
+
+  transition: 0.3s;
+}
+
+/* HOVER IMAGEN */
+
+.carousel img:hover{
+  transform: scale(1.02);
+}
+
+/* BOTONES CARRUSEL */
+
+.carousel button{
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 1.5rem;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(5px);
+
+  transition: 0.3s;
+}
+
+/* HOVER BOTONES */
+
+.carousel button:hover{
+  background: rgba(0,198,255,0.35);
+
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px){
+
+  .registro-container{
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .carousel img{
+    width: 300px;
+  }
+
+  .formulario{
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+@media(max-width: 500px){
+
+  .registro{
+    padding: 40px 15px;
+  }
+
+  .formulario{
+    padding: 30px 20px;
+  }
+
+  .formulario h2{
+    font-size: 1.6rem;
+  }
+
+  .carousel img{
+    width: 240px;
+  }
+
+  .carousel button{
+    width: 40px;
+    height: 40px;
+  }
+}

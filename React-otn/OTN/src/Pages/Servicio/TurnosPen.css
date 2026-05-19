@@ -1,0 +1,135 @@
+.search-area {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  position: relative;
+}
+
+.search-area input {
+  width: 550px;
+  height: 38px;
+  border-radius: 20px;
+  border: none;
+  padding-left: 20px;
+}
+
+.icon {
+  position: absolute;
+  right: 360px;
+  top: 6px;
+  font-size: 22px;
+}
+
+
+.main-layout {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 60px;
+}
+
+.left-panel {
+  width: 28%;
+  height: 70vh;
+  background: rgba(150,150,150,0.25);
+  border-radius: 25px;
+  padding-top: 50px;
+  text-align: center;
+}
+
+.btn {
+  display: block;
+  width: 70%;
+  padding: 12px;
+  margin: 22px auto;
+  border-radius: 20px;
+  background: #9cc9d6;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: black;
+}
+
+.mid { background: #5acdde; }
+.low { background: #33a6c8; }
+
+
+.right-panel {
+  width: 60%;
+  height: 70vh;
+  background: rgba(160,160,160,0.28);
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+}
+
+.title {
+  background: #15253d;
+  width: 45%;
+  margin: 0 auto;
+  padding: 8px 0;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.turno-actual {
+  background: #8a1fc6;
+  width: 120px;
+  height: 120px;
+  margin: 15px auto;
+  border-radius: 20px;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.turnos-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  grid-gap: 20px;
+  justify-content: center;
+}
+
+.box {
+  background: #5a6377;
+  width: 120px;
+  height: 120px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 45px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.green {
+  background: #54c47b !important;
+}
+
+.purple {
+  background: #8a1fc6 !important;
+}
+
+.btn-row {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.boton {
+  padding: 10px 30px;
+  font-size: 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+.az {
+  background: #33a6c8;
+  color: black;
+}

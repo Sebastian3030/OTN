@@ -1,0 +1,158 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+main {
+  width: 100%;
+  min-height: 75vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 80px 20px;
+
+  background-image: url(LogoOTN.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* CAPA OSCURA */
+
+main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 8, 25, 0.75)
+  );
+
+  backdrop-filter: blur(2px);
+}
+
+/* CONTENIDO */
+
+.left {
+  width: 100%;
+  max-width: 850px;
+
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+
+  padding: 50px 40px;
+
+  border-radius: 25px;
+
+  background: rgba(5, 15, 35, 0.45);
+
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.5),
+    0 0 25px rgba(0, 183, 255, 0.1);
+}
+
+/* PÁRRAFOS */
+
+.left p {
+  color: white;
+
+  font-size: 1.25rem;
+  line-height: 1.9;
+
+  margin-bottom: 30px;
+
+  font-weight: 400;
+
+  text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+/* LINKS */
+
+.left a {
+  text-decoration: none;
+}
+
+/* BOTÓN */
+
+.left button {
+  margin-top: 10px;
+
+  padding: 15px 45px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #08b8c9,
+    #1fd7ff
+  );
+
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.35s ease;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3),
+    0 0 15px rgba(0, 217, 255, 0.3);
+}
+
+/* HOVER */
+
+.left button:hover {
+  transform: translateY(-4px) scale(1.03);
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  box-shadow:
+    0 12px 25px rgba(0,0,0,0.45),
+    0 0 25px rgba(0, 198, 255, 0.5);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  main {
+    padding: 40px 15px;
+  }
+
+  .left {
+    padding: 35px 25px;
+  }
+
+  .left p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .left button {
+    width: 100%;
+    max-width: 280px;
+  }
+}

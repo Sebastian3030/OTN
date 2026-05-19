@@ -1,0 +1,340 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.editClient{
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 40px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("./LogoOTN.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+.editClient::before{
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.72),
+    rgba(0,10,30,0.88)
+  );
+
+  backdrop-filter: blur(3px);
+}
+
+/* CONTENIDO */
+
+.content{
+  width: 100%;
+  max-width: 1300px;
+
+  display: flex;
+
+  gap: 30px;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* FORMULARIO */
+
+.form-box{
+  flex: 1;
+
+  padding: 35px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* TITULO */
+
+.form-box h2{
+  text-align: center;
+
+  color: white;
+
+  font-size: 2rem;
+
+  margin-bottom: 15px;
+}
+
+/* LINEA */
+
+.form-box hr{
+  border: none;
+  height: 1px;
+
+  background: rgba(255,255,255,0.1);
+
+  margin-bottom: 30px;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+  margin-bottom: 25px;
+}
+
+/* LABEL */
+
+.input-group label{
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* CONTENEDOR INPUT */
+
+.input-container{
+  display: flex;
+  align-items: center;
+
+  padding: 0 15px;
+
+  height: 55px;
+
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.08);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: 0.3s;
+}
+
+/* FOCUS CONTENEDOR */
+
+.input-container:focus-within{
+  border: 1px solid #00d9ff;
+
+  box-shadow:
+    0 0 12px rgba(0,217,255,0.35);
+}
+
+/* INPUT */
+
+.input-container input{
+  flex: 1;
+
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 1rem;
+}
+
+/* PLACEHOLDER */
+
+.input-container input::placeholder{
+  color: rgba(255,255,255,0.6);
+}
+
+/* ICONO */
+
+.edit-icon{
+  width: 22px;
+
+  opacity: 0.8;
+}
+
+/* PANEL AVATAR */
+
+.avatar-panel{
+  width: 350px;
+  min-width: 320px;
+
+  padding: 35px 25px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  text-align: center;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+  height: fit-content;
+}
+
+/* AVATAR */
+
+.big-avatar{
+  width: 220px;
+  height: 220px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 4px solid rgba(255,255,255,0.15);
+
+  box-shadow:
+    0 0 25px rgba(0,198,255,0.25);
+
+  transition: 0.3s;
+}
+
+/* HOVER AVATAR */
+
+.big-avatar:hover{
+  transform: scale(1.03);
+}
+
+/* BOTONES AVATAR */
+
+.avatar-buttons{
+  margin-top: 25px;
+
+  display: flex;
+  justify-content: center;
+
+  gap: 18px;
+}
+
+/* ICONOS */
+
+.avatar-buttons img{
+  width: 50px;
+  height: 50px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* HOVER ICONOS */
+
+.avatar-buttons img:hover{
+  transform: scale(1.15);
+}
+
+/* BOTÓN GUARDAR */
+
+.save-btn{
+  margin-top: 30px;
+
+  width: 100%;
+
+  padding: 16px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER BOTÓN */
+
+.save-btn:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00e1ff,
+    #005eff
+  );
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.35);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px){
+
+  .content{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .avatar-panel{
+    width: 100%;
+    max-width: 500px;
+  }
+}
+
+@media(max-width: 700px){
+
+  .editClient{
+    padding: 25px 15px;
+  }
+
+  .form-box{
+    padding: 25px;
+  }
+
+  .form-box h2{
+    font-size: 1.7rem;
+  }
+
+  .big-avatar{
+    width: 170px;
+    height: 170px;
+  }
+
+  .input-container{
+    height: 50px;
+  }
+}

@@ -1,0 +1,370 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* BODY */
+
+-infpro{
+  min-height: 100vh;
+
+  background-image: url("./LogoOTN.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: white;
+
+  position: relative;
+
+  overflow-x: hidden;
+}
+
+/* OVERLAY */
+
+-infpro::before{
+  content: "";
+
+  position: fixed;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.72),
+    rgba(0,10,30,0.88)
+  );
+
+  backdrop-filter: blur(3px);
+
+  z-index: -1;
+}
+
+/* MAIN */
+
+main{
+  width: 100%;
+
+  padding: 50px 25px;
+}
+
+/* PRODUCTO */
+
+.producto{
+  width: 100%;
+  max-width: 1350px;
+
+  margin: auto;
+
+  display: flex;
+
+  gap: 40px;
+
+  padding: 40px;
+
+  border-radius: 35px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* IZQUIERDA */
+
+.imagen-info{
+  flex: 1;
+
+  display: flex;
+
+  gap: 35px;
+}
+
+/* IMAGENES */
+
+.imagen-info img{
+  width: 260px;
+  height: 340px;
+
+  object-fit: cover;
+
+  border-radius: 25px;
+
+  border: 2px solid rgba(255,255,255,0.08);
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* HOVER */
+
+.imagen-info img:hover{
+  transform: scale(1.03);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.18);
+}
+
+/* INFO */
+
+.info{
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+/* TITULO */
+
+.info h1{
+  font-size: 2.5rem;
+
+  margin-bottom: 20px;
+}
+
+/* TEXTO */
+
+.info p{
+  font-size: 1rem;
+
+  line-height: 1.8;
+
+  color: rgba(255,255,255,0.88);
+
+  margin-bottom: 15px;
+}
+
+/* PRECIO */
+
+.precio{
+  font-size: 2rem;
+  font-weight: bold;
+
+  color: #00d9ff;
+
+  margin-top: 15px;
+}
+
+/* PANEL COMPRA */
+
+.comprar{
+  width: 350px;
+  min-width: 320px;
+
+  padding: 30px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* TITULO */
+
+.comprar h2{
+  margin-bottom: 25px;
+
+  font-size: 1.5rem;
+}
+
+/* LABELS */
+
+.comprar label{
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* SELECT */
+
+.comprar select{
+  width: 100%;
+
+  padding: 14px;
+
+  border-radius: 16px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  margin-bottom: 20px;
+
+  outline: none;
+
+  font-size: 1rem;
+}
+
+/* OPTIONS */
+
+.comprar option{
+  background: #0f172a;
+}
+
+/* VENDEDOR */
+
+.vendedor{
+  margin-top: 25px;
+
+  padding: 18px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.05);
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+/* PERFIL */
+
+.perfil-vendedor{
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 2px solid rgba(255,255,255,0.12);
+}
+
+/* TEXTO */
+
+.vendedor-info h3{
+  font-size: 1rem;
+}
+
+.disponible{
+  color: #36d67c;
+
+  font-size: 0.9rem;
+
+  margin-top: 4px;
+}
+
+/* BOTÓN */
+
+.btn-comprar{
+  width: 100%;
+
+  margin-top: 30px;
+
+  padding: 16px;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER */
+
+.btn-comprar:hover{
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #00e1ff,
+    #005eff
+  );
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.45),
+    0 0 20px rgba(0,198,255,0.35);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1100px){
+
+  .producto{
+    flex-direction: column;
+  }
+
+  .comprar{
+    width: 100%;
+  }
+}
+
+@media(max-width: 800px){
+
+  .imagen-info{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imagen-info img{
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .info{
+    text-align: center;
+  }
+
+  .info h1{
+    font-size: 2rem;
+  }
+}
+
+@media(max-width: 600px){
+
+  main{
+    padding: 25px 15px;
+  }
+
+  .producto{
+    padding: 25px 20px;
+  }
+
+  .comprar{
+    padding: 25px 20px;
+  }
+
+  .info h1{
+    font-size: 1.7rem;
+  }
+
+  .precio{
+    font-size: 1.6rem;
+  }
+}
